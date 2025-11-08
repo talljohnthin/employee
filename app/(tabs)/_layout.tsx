@@ -14,12 +14,15 @@ function TabBarIcon(props: {
 
 export default function TabLayout() {
   return (
-    <Tabs screenOptions={{}}>
+    <Tabs screenOptions={{ tabBarStyle: { paddingTop: 4 } }}>
       <Tabs.Screen
-        name="index"
+        name="absent"
         options={{
-          title: "Tab One",
-          tabBarIcon: ({ color }) => <TabBarIcon name="code" color={color} />,
+          title: "Absent & Undertime",
+          tabBarLabelStyle: {
+            marginTop: 6,
+          },
+          tabBarIcon: ({ color }) => <TabBarIcon name="users" color={color} />,
           headerRight: () => (
             <Link href="/modal" asChild>
               <Pressable>
@@ -37,10 +40,15 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="two"
+        name="birthday"
         options={{
-          title: "Tab Two",
-          tabBarIcon: ({ color }) => <TabBarIcon name="code" color={color} />,
+          title: "Birthday",
+          tabBarLabelStyle: {
+            marginTop: 6,
+          },
+          tabBarIcon: ({ color }) => (
+            <TabBarIcon name="birthday-cake" color={color} />
+          ),
         }}
       />
     </Tabs>

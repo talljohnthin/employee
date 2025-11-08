@@ -1,6 +1,6 @@
 import { View, Text } from "react-native";
 
-export default function TabOneScreen() {
+export default function TabAbsentScreen() {
   return (
     <View>
       <Text>Tab One</Text>

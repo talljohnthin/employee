@@ -1,6 +1,6 @@
 import { View, Text } from "react-native";
 
-export default function TabTwoScreen() {
+export default function TabBirthdayScreen() {
   return (
     <View>
       <View className="items-center justify-center">
