@@ -1,7 +1,4 @@
-import { StyleSheet } from "react-native";
-
-import EditScreenInfo from "@/components/EditScreenInfo";
-import { Text, View } from "@/components/Themed";
+import { View, Text } from "react-native";
 
 export default function TabTwoScreen() {
   return (
